@@ -9,6 +9,7 @@
 |---------|-------------|--------|-------|
 | **LEDGER** | Self-verifying RAG system that decomposes answers into atomic claims, checks each against source evidence, and rewrites unsupported statements | Raised table-cell accuracy from **30.5%** to **100%**; **223** automated tests in CI | Docling, OpenTelemetry, Arize Phoenix, AWS EC2 |
 | **TheraMind** | Fine-tuned from Llama 3.2-3B with ChromaDB-based RAG | Improved ROUGE-L from **0.40** to **0.78** in **19.5 minutes** on RTX 4090 using QLoRA and DPO on **9,250** dialogues | Llama 3.2-3B, QLoRA, DPO, ChromaDB, FastAPI, Docker |
+| **[AI Career Digital Twin](https://github.com/Vishnu-K-Menon/AI-Career-Digital-Twin)** | AI agent that represents me to recruiters: a chat grounded in my professional summary and LinkedIn profile, with a tool-calling loop that logs questions it can't answer and captures contact details | Real-time push notifications for unknown questions and follow-up requests; [live on Hugging Face Spaces](https://vkm47-twin.hf.space) | OpenAI function calling, Gradio, pypdf, Pushover, Hugging Face Spaces |
 | **agentops-sentinel** | Supervisor/critique agent framework for support-ticket triage | Reliable, cost-bounded triage with OpenTelemetry tracing | LangGraph, FastAPI, Redis, OpenTelemetry, Python |
 | **driftguard-llm** | Automated regression detection for RAG and LLM quality before production deployment | Catches silent quality regressions in CI/CD | Python, MLflow, Prometheus |
 | **agentgate** | API gateway for LLM agents with per-agent auth, scoped permissions, spend/rate limits, and audit logs | Safe internal API exposure for agentic AI | FastAPI, PostgreSQL, Redis, OpenTelemetry, Docker |
@@ -60,10 +61,11 @@ Improved ROUGE-L from **0.40** to **0.78** with a **19.5-minute** training runti
   <img src="https://skillicons.dev/icons?i=py,sklearn,pytorch,tensorflow,dart,ts,html,fastapi,docker,kubernetes,terraform,githubactions,postgres,mysql,mongodb,prometheus&theme=dark&perline=8" alt="py, sklearn, pytorch, tensorflow, dart, ts, html, fastapi, docker, kubernetes, terraform, githubactions, postgres, mysql, mongodb, prometheus" />
 </p>
 
-<p align="center"><a href="mailto:vishnumenon@myworkgmail.com"><b>Email</b></a> &nbsp;·&nbsp; <a href="http://www.linkedin.com/in/vkm47"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://vkm47-theramind-ai.hf.space/"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://github.com/Vishnu-K-Menon"><b>GitHub</b></a></p>
+<p align="center"><a href="mailto:vishnumenon@myworkgmail.com"><b>Email</b></a> &nbsp;·&nbsp; <a href="http://www.linkedin.com/in/vkm47"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://vishnukrishnakumarmenon.com"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://vkm47-theramind-ai.hf.space/"><b>TheraMind Demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Vishnu-K-Menon"><b>GitHub</b></a></p>
 
 ## ✦ Projects
 
+- [AI-Career-Digital-Twin](https://github.com/Vishnu-K-Menon/AI-Career-Digital-Twin) — AI agent that represents me to recruiters: a Gradio chat grounded in my summary and LinkedIn, with OpenAI tool calling to log unknown questions and capture contact details via Pushover. Deployed on Hugging Face Spaces.
 - [driftguard-llm](https://github.com/Vishnu-K-Menon/driftguard-llm) — Catch silent RAG/LLM quality regressions before your users do.
 - [agentops-sentinel](https://github.com/Vishnu-K-Menon/agentops-sentinel) — A supervisor/critique agent framework for support-ticket triage, reliable, cost-bounded, and fully traced.
 - [advanced-rag-llm-app](https://github.com/Vishnu-K-Menon/advanced-rag-llm-app) — This project is a self-contained summer-internship-level implementation of an advanced AI application that combines Retrieval-Augmented Generation (RAG)…
