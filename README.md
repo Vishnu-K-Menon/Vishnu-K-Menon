@@ -35,14 +35,7 @@ Improved ROUGE-L from **0.40** to **0.78** with a **19.5-minute** training runti
 
 </details>
 
-## ✦ Experience
 
-| Period | Role | Company | Highlights |
-|--------|------|---------|------------|
-| *Aug 2025 – Present* | AI/ML Engineer | C3 AI | Architected multi-tenant LLM platform serving **1M+ daily requests** with **99.9%** uptime; reduced infrastructure costs by **35%** and deployment cycles from **10 days** to **2 days** |
-| *Jan 2023 – Jul 2024* | AI/ML Engineer | Glean | Improved semantic ranking top-3 relevance by **18%** and click-through rates by **9%**; reduced p95 query latency by **40%** (820 ms to 490 ms) |
-| *Aug 2021 – Dec 2022* | Data Scientist | Accenture | Built retail demand-forecasting model reducing MAPE from **18%** to **14%**; automated ticket routing saving **1,200 agent hours** quarterly and **25 analyst hours** weekly |
-| *Jan 2021 – Jul 2021* | Associate Data Scientist | Accenture | Prototyped recommendation system achieving **12%** CTR increase; trained churn models reaching **0.86 AUC** and BERT classifier achieving **91% F1** on **10K** records |
 
 ## ✦ Credentials
 
