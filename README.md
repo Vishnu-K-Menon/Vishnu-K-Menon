@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.sv" />
   <img src="./assets/bento-light.svg" alt="Vishnu Krishnakumar Menon: AI/ML Engineer" width="100%" />
 </picture>
 
